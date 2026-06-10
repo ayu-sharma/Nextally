@@ -1,0 +1,13 @@
+export { Nav } from "./Nav";
+export { Hero } from "./Hero";
+export { DashboardMock } from "./DashboardMock";
+export { Stats } from "./Stats";
+export { ProblemSolution } from "./ProblemSolution";
+export { Features } from "./Features";
+export { How } from "./How";
+export { Gst } from "./Gst";
+export { Security } from "./Security";
+export { Pricing } from "./Pricing";
+export { Faq } from "./Faq";
+export { Cta } from "./Cta";
+export { Footer } from "./Footer";
