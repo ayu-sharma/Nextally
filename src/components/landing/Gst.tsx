@@ -18,7 +18,7 @@ export function Gst() {
   return (
     <section id="gst" className="mx-auto max-w-7xl scroll-mt-24 px-5 py-16 sm:px-8 sm:py-24">
       <div className="grid items-center gap-12 lg:grid-cols-2">
-        <div>
+        <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
           <Eyebrow>The hard part, automated</Eyebrow>
           <h2 className="mt-5 text-balance font-display text-4xl tracking-tight text-foreground sm:text-5xl">
             Set the slab once. We do the math.
@@ -58,10 +58,10 @@ export function Gst() {
               </span>
             </div>
 
-            <div className="grid grid-cols-[1.1fr_0.7fr_0.5fr_0.6fr_0.8fr] gap-2 px-5 py-3 text-[10px] uppercase tracking-wider text-foreground/45">
+            <div className="grid grid-cols-[1.1fr_0.7fr_0.6fr_0.8fr] gap-2 px-5 py-3 text-[10px] uppercase tracking-wider text-foreground/45">
               <span>Category</span>
               <span>Price</span>
-              <span>GST</span>
+              {/* <span>GST</span> */}
               <span>Sold</span>
               <span className="text-right">GST ₹</span>
             </div>
@@ -69,11 +69,11 @@ export function Gst() {
             {parsed.map((r) => (
               <div
                 key={r.cat}
-                className="grid grid-cols-[1.1fr_0.7fr_0.5fr_0.6fr_0.8fr] items-center gap-2 px-5 py-3 text-sm odd:bg-panel/40"
+                className="grid grid-cols-[1.1fr_0.7fr_0.6fr_0.8fr] items-center gap-2 px-5 py-3 text-sm odd:bg-panel/40"
               >
                 <span className="font-medium text-foreground">{r.cat}</span>
                 <span className="text-foreground/70">₹{r.price}</span>
-                <span className="text-foreground/55">{r.gst}</span>
+                {/* <span className="text-foreground/55">{r.gst}</span> */}
                 <span className="text-foreground/70">{r.sold}</span>
                 <span className="text-right font-medium text-gold-ink">{inr(r.gst)}</span>
               </div>
